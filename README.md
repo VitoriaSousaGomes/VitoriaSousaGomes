@@ -23,11 +23,11 @@ Atualmente, estou desenvolvendo minhas habilidades em programação por meio de 
 
 ## 📌 Projetos em destaque
 
-- **Controle de Gastos Pessoais:** aplicação web voltada à organização financeira.
-- **Gerenciador de Tarefas:** projeto para organização e gerenciamento de atividades.
-- **PlayNest:** plataforma de mini-jogos desenvolvida com tecnologias web.
-- **Sistema Esportivo:** projeto acadêmico de gerenciamento de empréstimos esportivos.
-- **API Floricultura:** participação em projeto acadêmico colaborativo, com responsabilidade pela documentação.
+- [Controle de Gastos Pessoais](https://github.com/VitoriaSousaGomes/controle-de-gastos) — Aplicação web para organização e acompanhamento financeiro.
+- [Gerenciador de Tarefas](https://github.com/VitoriaSousaGomes/gerenciador-de-tarefas) — Aplicação para gerenciamento de tarefas, prioridades e prazos.
+- [PlayNest](https://github.com/VitoriaSousaGomes/PlayNest) — Plataforma de mini-jogos interativos desenvolvida com tecnologias web.
+- [Sistema Esportivo](https://github.com/VitoriaSousaGomes/Esportivo) — Projeto acadêmico de gerenciamento de empréstimos esportivos.
+- [API Floricultura](https://github.com/andreassl/Projeto-Final-BackEnd---Parte-1) — Participação em projeto colaborativo, com responsabilidade pela documentação técnica.
 
 ## 📚 Atualmente estudando
 

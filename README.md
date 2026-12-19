@@ -38,7 +38,7 @@ Atualmente, estou desenvolvendo minhas habilidades em programação por meio de 
 
 ## 📫 Contato
 
-- LinkedIn: [Meu perfil](https://www.linkedin.com/in/vitoria-sousa-gomes/)
+- LinkedIn: [Meu perfil](www.linkedin.com/in/vitória-sousa-gomes-441707351)
 
 ---
 

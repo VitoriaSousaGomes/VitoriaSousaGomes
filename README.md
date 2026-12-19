@@ -1,16 +1,45 @@
-## Hi there 👋
+# Olá! Eu sou a Vitória Sousa 👋
 
-<!--
-**VitoriaSousaGomes/VitoriaSousaGomes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na Universidade Estadual do Maranhão (UEMA).
 
-Here are some ideas to get you started:
+💻 Tenho interesse em **Desenvolvimento Web e Full Stack**, buscando aprimorar meus conhecimentos e construir aplicações cada vez mais completas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, estou desenvolvendo minhas habilidades em programação por meio de projetos acadêmicos e pessoais.
+
+## 🚀 Tecnologias e ferramentas
+
+**Conhecimentos:**
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+
+**Ferramentas:**
+
+- Git
+- GitHub
+- VS Code
+
+## 📌 Projetos em destaque
+
+- **Controle de Gastos Pessoais:** aplicação web voltada à organização financeira.
+- **Gerenciador de Tarefas:** projeto para organização e gerenciamento de atividades.
+- **PlayNest:** plataforma de mini-jogos desenvolvida com tecnologias web.
+- **Sistema Esportivo:** projeto acadêmico de gerenciamento de empréstimos esportivos.
+- **API Floricultura:** participação em projeto acadêmico colaborativo, com responsabilidade pela documentação.
+
+## 📚 Atualmente estudando
+
+- Aprofundamento em JavaScript.
+- Lógica de programação.
+- Desenvolvimento Back-end com Python.
+- Conceitos de desenvolvimento Full Stack.
+
+## 📫 Contato
+
+- LinkedIn: [Meu perfil](https://www.linkedin.com/in/vitoria-sousa-gomes/)
+
+---
+
+⭐ Obrigada por visitar meu perfil!
